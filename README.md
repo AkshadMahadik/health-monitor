@@ -98,6 +98,4 @@ Main settings are in src/main/resources/application.properties:
 - Add alert thresholds for CPU and memory
 - Add authentication and restricted CORS for production
 
-## License
 
-MIT (or your preferred license)
